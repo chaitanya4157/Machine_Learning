@@ -93,6 +93,3 @@ This project was developed as part of the CodeAlpha Python Programming Internshi
 
 The project follows the Task Automation requirement of automating a small repetitive task using Python.
 
-11. Author
-
-Chaitanya Deshaboina
