@@ -101,6 +101,3 @@ This project was developed as part of the CodeAlpha Python Programming Internshi
 
 The project follows the requirements of the Stock Portfolio Tracker task, which focuses on user input, predefined stock prices, investment calculations, and optional file handling.
 
-11. Author
-
-Chaitanya Deshaboina 
