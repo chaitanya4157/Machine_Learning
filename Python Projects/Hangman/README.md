@@ -179,10 +179,6 @@ This project was developed as part of the CodeAlpha Python Programming Internshi
 
 The implementation follows the assigned Hangman requirements while extending the basic task with additional features designed to improve interaction and usability.
 
----
 
-11. Author
-
-Chaitanya Deshaboina
 
 
