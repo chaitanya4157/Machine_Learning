@@ -111,7 +111,3 @@ This project was completed as part of the CodeAlpha Python Programming Internshi
 
 The task requires creating a basic rule-based chatbot using predefined responses and Python fundamentals.
 
-12. Author
-
-Chaitanya Deshaboina
-
